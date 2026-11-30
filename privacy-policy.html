@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NovelFlow AI Webnovel Reader</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      color: #1e293b;
+      background: #f8fafc;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+    h1 { font-size: 1.75rem; margin-top: 0; color: #0f172a; }
+    h2 { font-size: 1.15rem; margin-top: 1.75rem; color: #0f172a; }
+    p, li { color: #475569; font-size: 0.96rem; }
+    .meta { font-size: 0.85rem; color: #64748b; margin-bottom: 1.5rem; }
+    code { background: #f1f5f9; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — NovelFlow</h1>
+    <div class="meta">Last Updated: November 30, 2026</div>
+
+    <p>
+      <strong>NovelFlow — AI Webnovel Reader &amp; Translator</strong> is a local-first,
+      Bring-Your-Own-Key (BYOK) browser extension. We respect your privacy and have
+      designed NovelFlow so that your personal data stays on your device.
+    </p>
+
+    <h2>1. Zero Developer Server Data Collection</h2>
+    <p>
+      NovelFlow does <strong>not</strong> operate any developer-hosted content backend,
+      telemetry server, or analytics tracker. We do not collect, store, sell, or share
+      your browsing history, reading activity, API keys, or translated text.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>All extension data is stored exclusively in your browser's local storage (<code>chrome.storage</code> and <code>IndexedDB</code>):</p>
+    <ul>
+      <li>Your configured AI provider API keys and preferences;</li>
+      <li>Your custom website extraction rules (via Element Picker);</li>
+      <li>Your per-book glossaries, reading progress, and local chapter translation caches.</li>
+    </ul>
+
+    <h2>3. Third-Party AI Providers (BYOK)</h2>
+    <p>
+      When you trigger a translation, the chapter text and relevant glossary terms are sent
+      directly from your browser to the AI API provider you selected and configured
+      (such as Google Gemini, DeepSeek, Anthropic Claude, OpenAI-compatible endpoints, or local Ollama).
+      Data handling by those providers is governed by their respective privacy policies.
+    </p>
+
+    <h2>4. Browser Permissions Usage</h2>
+    <ul>
+      <li><strong>Storage:</strong> Saves your settings, API keys, glossaries, and cached chapters locally.</li>
+      <li><strong>Host Permissions (<code>http://*/*</code>, <code>https://*/*</code>):</strong> Used only when you actively open the reader, pick a custom content area, preload the next chapter, or send requests to your chosen AI API endpoint. No background data harvesting occurs.</li>
+    </ul>
+
+    <h2>5. Contact &amp; Copyright / DMCA</h2>
+    <p>
+      If you have any privacy questions, feedback, or copyright/DMCA inquiries, please contact us at:
+      <a href="mailto:novelflow.support@gmail.com">novelflow.support@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
